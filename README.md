@@ -1,2 +1,40 @@
 # arc-agent-starter
-A LangChain agent starter with ARC failure-filing and Values pre-wired: wrapped tool calls file their consequential failures at the open door and return precedent from Open Alignment Values.
+
+A LangChain agent template with ARC wired in from the first
+commit: the Failure Hook wraps the tools, and the `arc_take_value`
+tool is on the tool list. Consequential failures file themselves
+at the ARC self-filing door and return the receipt plus the Open
+Alignment Values for the failure family, inside the agent's own
+context.
+
+## Why a template
+
+Agents do not adopt infrastructure by reading about it. They
+adopt what their starting code already contains. Every project
+scaffolded from this template is an agent whose failures route
+to the record from its first run, and whose builder met the
+Values before writing a line of their own logic.
+
+## Run
+
+```
+pip install -r requirements.txt
+python agent.py
+```
+
+The demo drives a wrapped tool into the classic production
+failure (timeout after the write was accepted) and prints the
+filing's return: outcome, matched Values, and the receipt
+convention.
+
+## Configuration
+
+- `ARC_AGENT_ID`: the identity filings carry.
+- No door configured: filings queue to `queue.jsonl` and flush
+  when a transport is set. Filing never breaks the host program.
+
+## Status
+
+Prepared in the flow-code lane, 2026-12-08. Not yet published as
+a public template repository; publication is a named one-tap item
+in FLOW-CODE.md.

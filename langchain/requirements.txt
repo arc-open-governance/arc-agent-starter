@@ -1,0 +1,4 @@
+langchain-core>=0.3
+pydantic>=2
+arc-values>=1.0.0
+arc-failure-hook>=0.1.1

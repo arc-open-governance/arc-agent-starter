@@ -35,9 +35,12 @@ convention.
 
 ## Status
 
-Prepared in the flow-code lane, 2026-12-08. Not yet published as
-a public template repository; publication is a named one-tap item
-in FLOW-CODE.md.
+Published 2026-12-08 as a public repository under
+arc-open-governance. The record it wires into is live: the ARC
+Genesis register is issued and published
+(https://arcopengovernance.org/arc-economy-earned-genesis) and
+the machine marketplace is open at
+https://arc-marketplace.fly.dev.
 
 ## Harness paths
 
